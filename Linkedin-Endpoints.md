@@ -1,0 +1,2 @@
+# List of Endpoints:
+- People from multilogin company: "https://www.linkedin.com/voyager/api/graphql?variables=(start:60,origin:FACETED_SEARCH,query:(flagshipSearchIntent:ORGANIZATIONS_PEOPLE_ALUMNI,queryParameters:List((key:currentCompany,value:List(15075551)),(key:resultType,value:List(ORGANIZATION_ALUMNI))),includeFiltersInResponse:true),count:10)&queryId=voyagerSearchDashClusters.95320680745fac26b18ba5d78fdd267d"
